@@ -7,7 +7,6 @@ import java.io.*;
 import java.net.*;
 
 public class Shell {
-
     public static void main(String[] args) {
         try {
             String Host = "127.0.0.1";
